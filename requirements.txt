@@ -1,0 +1,8 @@
+SpeechRecognition
+pyaudio
+edge-tts
+pygame
+google-generativeai
+AppOpener
+python-dotenv
+numpy
